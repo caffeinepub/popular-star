@@ -1,0 +1,54 @@
+type Video = 
+ record {
+   clickbait: bool;
+   comments: int;
+   contentType: text;
+   dislikes: int;
+   id: nat;
+   likes: int;
+   productionTimeHours: nat;
+   sponsorshipRevenue: int;
+   title: text;
+   trending: bool;
+   uploadTimestamp: int;
+   views: int;
+ };
+type UtoobChannel = 
+ record {
+   accumulatedRevenue: int;
+   category: text;
+   dateRegistered: nat;
+   name: text;
+   rank: nat;
+   subscriberCount: int;
+   uploadSlotsAvailable: nat;
+   videos: vec Video;
+ };
+type TopChannel = 
+ record {
+   category: text;
+   name: text;
+   rank: nat;
+   subscriberCount: int;
+ };
+type PlayerProfile = 
+ record {
+   gems: int;
+   money: int;
+   totalEarnings: int;
+ };
+service : {
+  changeCategory: (newCategory: text) -> (UtoobChannel);
+  collectYearlyEarnings: () -> (UtoobChannel);
+  createUtoobChannel: (name: text, category: text) -> (UtoobChannel);
+  deleteUtoobChannel: () -> ();
+  doGiveaway: (amount: int) -> (UtoobChannel);
+  getPlayerProfile: () -> (PlayerProfile) query;
+  getShoutout: () -> (UtoobChannel);
+  getTopChannels: () -> (vec TopChannel) query;
+  getUtoobChannel: () -> (opt UtoobChannel) query;
+  participateConvention: () -> (UtoobChannel);
+  promoteChannel: () -> (UtoobChannel);
+  uploadVideo: (title: text, contentType: text, clickbait: bool,
+   productionHours: nat) -> (UtoobChannel);
+}

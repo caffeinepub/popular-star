@@ -1,0 +1,34 @@
+// Version: 1.0.0
+type UtoobChannel__918632638 =
+  {
+    accumulatedRevenue : Int;
+    category : Text;
+    dateRegistered : Nat;
+    name : Text;
+    rank : Nat;
+    subscriberCount : Int;
+    uploadSlotsAvailable : Nat;
+    videos : [Video__923681494]
+  };
+type Video__923681494 =
+  {
+    clickbait : Bool;
+    comments : Int;
+    contentType : Text;
+    dislikes : Int;
+    id : Nat;
+    likes : Int;
+    productionTimeHours : Nat;
+    sponsorshipRevenue : Int;
+    title : Text;
+    trending : Bool;
+    uploadTimestamp : Int;
+    views : Int
+  };
+actor {
+  stable nextVideoId : {var value : Nat};
+  stable playerGems : {var value : Int};
+  stable playerMoney : {var value : Int};
+  stable playerTotalEarnings : {var value : Int};
+  stable utoobChannel : {var value : ?UtoobChannel__918632638}
+};

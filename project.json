@@ -1,0 +1,21 @@
+{
+  "overview": "Popular Star is a social media tycoon game where you build and grow a YouTube-parody channel called Utoob. Upload videos, attract sponsors, grow your subscriber base, and climb the rankings to internet fame.",
+  "features": [
+    "Social media hub with platform selection (Utoob + Instafame Coming Soon)",
+    "Utoob channel page with full video list showing views, likes, dislikes, comments, and sponsorship revenue",
+    "Dashboard modal with 9 channel actions: Upload Video, Top Channels, Get Shoutout, Promote, Change Category, Giveaway, Convention, Analytics, Delete",
+    "Upload Video screen with title, clickbait toggle, content type selector, production time slider, sponsors and ads",
+    "Player money and gems tracked in header, all state persisted in backend",
+    "Dark teal game UI with gold accents throughout"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "tycoon",
+    "social-media",
+    "simulation",
+    "youtube-parody",
+    "dark-teal"
+  ],
+  "last_updated": "2026-04-08T10:25:22.881Z"
+}
